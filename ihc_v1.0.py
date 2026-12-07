@@ -795,7 +795,7 @@ distance_down_tif_path =  os.path.join(endereco_processos,"distance_down.tif").r
 distance_down_tif = driver.Create(distance_down_tif_path,x_dim, y_dim, 1, gdal.GDT_Float64)
 distance_down_tif= None
 
-subprocess.run(["DinfDistDown","-ang", dtmfillokang_tif_path, "-fel",  Weighting_Factor, "-src", target_tif_path,  
+subprocess.run(["DinfDistDown","-ang", dtmfillokang_tif_path, "-fel",  Pits_Removed_DTM, "-src", target_tif_path,  
             "-wg", invCS_tif_path,"-dd", distance_down_tif_path,"-m", "min","h" , "-nc"])
 
 
